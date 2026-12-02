@@ -1,0 +1,56 @@
+# Ad copy
+
+Short, accurate copy for banners, sponsored posts, newsletter slots and profile links. Every claim here comes from the books or the live site. Point every ad at https://hpc-ops-kit.vercel.app/ (or `/#order` for buy-now placements) until the Amazon links are live.
+
+## Headlines (up to 40 characters)
+
+- One shared picture of the supercomputer
+- Build it. Run it. Fix it.
+- HPC field references, tested on Slurm
+- Two HPC books. One shared picture.
+- Cluster SOPs and fault isolation trees
+
+## One-liners (up to 90 characters)
+
+- Two HPC field references for the people who buy, build, secure and staff supercomputers.
+- Five workload SOPs and nine fault isolation trees. Free 7-page sample.
+- From the first budget line to day-two operations. PDFs from $14.99.
+- A 1,064-node Slurm config, tested on a live controller. Read how it's built.
+- Both HPC books plus 13 hands-on Slurm labs for $24.99.
+
+## Two-line ads (headline + body, up to 150 characters of body)
+
+**One shared picture of the supercomputer**
+Getting to Know HPC gives executives, engineers, security teams and recruiters the same map of the system. 116 pages, $14.99 PDF.
+
+**Build it. Run it. Fix it.**
+The HPC Solutions Playbook: a production baseline, five workload SOPs and fault isolation trees for the failures that stop real clusters.
+
+**Break a cluster. Fix it. Get graded.**
+The HPC bundle includes 13 hands-on labs on a Slurm + Kubernetes cluster in Docker or Codespaces. Two books plus the lab for $24.99.
+
+**Read before you buy**
+Free 7-page sample from the HPC Reference Series: the 10 decisions that determine HPC outcomes and a fault isolation tree. No sign-up.
+
+## Audience-specific lines
+
+| Audience | Line |
+|---|---|
+| Executives and PMs | Sizing, total cost, an enforceable RFP, phase gates and an acceptance test plan for your next HPC buy. |
+| Infrastructure engineers | Every HPC engineering topic in build order, ending in a step-by-step 1,000-node reference build. |
+| Security and compliance | NIST SP 800-223 and 800-234, DISA STIGs, and where they collide with HPC. |
+| Recruiters and hiring managers | HPC job-description templates, a résumé keyword decoder, 20 scenario questions and a scorecard. |
+| Students and career changers | Learn HPC from the rack up, then practise on 13 graded labs. |
+
+## Profile and bio links
+
+- GitHub profile README line: `📘 Author of the HPC Reference Series: [hpc-ops-kit.vercel.app](https://hpc-ops-kit.vercel.app/)`
+- LinkedIn featured link title: `The HPC Reference Series (2026–27 Edition)`
+- Email signature: `Author, The HPC Reference Series · hpc-ops-kit.vercel.app`
+
+## Don't say
+
+- "Bestseller", "#1", ratings or review counts (none exist yet)
+- "Vendor-certified" or "endorsed by" anything (the books are independent)
+- "Tested on [hardware]" beyond what the validation statement lists
+- The new-visitor half-price offer (it is switched off in the site config)
