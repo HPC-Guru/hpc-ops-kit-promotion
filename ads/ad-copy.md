@@ -36,11 +36,14 @@ Free 7-page sample from the HPC Reference Series: the 10 decisions that determin
 
 | Audience | Line |
 |---|---|
-| Executives and PMs | Sizing, total cost, an enforceable RFP, phase gates and an acceptance test plan for your next HPC buy. |
-| Infrastructure engineers | Every HPC engineering topic in build order, ending in a step-by-step 1,000-node reference build. |
-| Security and compliance | NIST SP 800-223 and 800-234, DISA STIGs, and where they collide with HPC. |
-| Recruiters and hiring managers | HPC job-description templates, a résumé keyword decoder, 20 scenario questions and a scorecard. |
-| Students and career changers | Learn HPC from the rack up, then practise on 13 graded labs. |
+| Corporate managers and program leads | Sizing, total cost, an enforceable RFP, phase gates and an acceptance test plan for your next HPC buy. |
+| Senior engineers | Every HPC engineering topic in build order, ending in a step-by-step 1,000-node reference build. |
+| HPC Linux engineers | Warewulf, Slurm, InfiniBand and tiered storage as one production baseline, with scripts checked by Slurm and ShellCheck. |
+| ML engineers | An AI/ML training and inference SOP: PyTorch, NCCL, containers, GPU sizing and a GPU Xid fault tree. |
+| Cybersecurity | NIST SP 800-223 and 800-234, DISA STIGs, and where they collide with HPC. |
+| DoD and government | Classified and air-gapped HPC design and STIG-hardened builds, from 15+ years in federal and defense HPC. |
+
+Hiring teams are a secondary audience: the first book also has job-description templates, a résumé keyword decoder, 20 scenario questions and a scorecard.
 
 ## Profile and bio links
 

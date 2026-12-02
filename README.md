@@ -13,6 +13,17 @@
 
 ---
 
+## Who it's for
+
+| If you are | You'll use |
+|---|---|
+| **Corporate manager or program lead** | Sizing, total cost, on-prem versus cloud, an enforceable RFP, a phase-gated build program, an acceptance test plan, and a RACI matrix with one accountable owner per activity |
+| **Senior engineer** | Every engineering topic in build order, a step-by-step 1,000-node reference build, day-2 operations and tuning, and fault isolation trees for nine families of failure |
+| **HPC Linux engineer** | A production baseline (Warewulf, Slurm, InfiniBand, tiered storage), stateless versioned images, Terraform and Ansible, and job scripts checked with Slurm and ShellCheck |
+| **ML engineer** | An AI/ML training and inference SOP (PyTorch, NCCL, containers), GPU nodes from H200 to rack-scale systems, Kubernetes GPU scheduling, and a GPU Xid fault tree |
+| **Cybersecurity** | NIST SP 800-223 and 800-234, DISA STIGs and where they collide with HPC, and security built into the image at build time |
+| **DoD and government** | Classified and air-gapped design, STIG-hardened builds, and acquisition from RFP to acceptance testing. Written from public sources only: no classified or export-controlled material |
+
 ## The two books
 
 <table>

@@ -21,6 +21,8 @@ The bundle includes HPC Lab: 13 hands-on labs on a small Slurm + Kubernetes clus
 PDFs and a free 7-page sample: https://hpc-ops-kit.vercel.app/
 Paperback, hardcover and Kindle editions are in Amazon's review now. Links to follow.
 
-If you run, buy or hire for HPC, I'd welcome your read and your corrections.
+Written for corporate managers, senior and HPC Linux engineers, ML engineers, cybersecurity teams, and DoD and government programs. Everything comes from public sources; there's no classified or export-controlled material.
 
-#HPC #Supercomputing #Slurm #GPU #SystemsEngineering #DataCenter
+If you run, buy or secure HPC, I'd welcome your read and your corrections.
+
+#HPC #Supercomputing #Slurm #GPU #MLOps #Cybersecurity #DoD #SystemsEngineering
