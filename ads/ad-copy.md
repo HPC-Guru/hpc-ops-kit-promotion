@@ -1,9 +1,11 @@
 # Ad copy
 
-Short, accurate copy for banners, sponsored posts, newsletter slots and profile links. Every claim here comes from the books or the live site. Point every ad at https://hpc-ops-kit.vercel.app/ (or `/#order` for buy-now placements) until the Amazon links are live.
+Short, accurate copy for banners, sponsored posts, newsletter slots and profile links. Every claim here comes from the books or the live site. Point every ad at https://hpc-ops-kit.vercel.app/, or `/#order` for buy-now placements. Add the UTM tags from [campaign/launch-plan.md](../campaign/launch-plan.md) to paid placements so you can see which ones sell.
 
 ## Headlines (up to 40 characters)
 
+- Now available: the HPC Reference Series
+- On sale now: two HPC field references
 - One shared picture of the supercomputer
 - Build it. Run it. Fix it.
 - HPC field references, tested on Slurm
@@ -44,6 +46,13 @@ Free 7-page sample from the HPC Reference Series: the 10 decisions that determin
 | DoD and government | Classified and air-gapped HPC design and STIG-hardened builds, from 15+ years in federal and defense HPC. |
 
 Hiring teams are a secondary audience: the first book also has job-description templates, a résumé keyword decoder, 20 scenario questions and a scorecard.
+
+## Calls to action
+
+- Get the books
+- Get the complete series: $24.99
+- Read the free sample
+- Download now
 
 ## Profile and bio links
 

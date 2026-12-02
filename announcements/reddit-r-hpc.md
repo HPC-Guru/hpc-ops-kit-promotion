@@ -1,6 +1,6 @@
 # Reddit: r/HPC
 
-**Before posting:** read r/HPC's sidebar rules on self-promotion and flair. Post as yourself, say plainly that you're the author, and stay in the comments to answer questions. If the rules ask for it, lead with the free sample rather than the store.
+**Before posting:** read r/HPC's sidebar rules on self-promotion and flair. Post as yourself, say plainly that you're the author, and stay in the comments to answer questions. Reddit rewards candor over polish, so this one stays plain on purpose. If the rules ask for it, lead with the free sample rather than the store.
 
 **Flair:** whatever the sub uses for resources or announcements
 **Title:** I wrote two HPC references (cluster SOPs, fault isolation trees, acquisition and hiring guides). Free 7-page sample inside, feedback welcome
@@ -26,6 +26,5 @@ Background: 15+ years running HPC in federal, defense and research environments,
 
 - Free 7-page sample (exec summary + a fault isolation tree), no sign-up: https://hpc-ops-kit.vercel.app/files/HPC_Reference_Series_Sample.pdf
 - Site: https://hpc-ops-kit.vercel.app/ ($14.99 per PDF, $24.99 for both plus a 13-lab Slurm/Kubernetes practice cluster)
-- Paperback, hardcover and Kindle are in Amazon's review; I'll add links in the comments when they're live
 
 If you spot something wrong, tell me here. Fixes go into numbered errata and buyers get the corrected revision free.

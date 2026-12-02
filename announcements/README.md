@@ -1,16 +1,15 @@
 # Launch announcements
 
-Every piece here is a draft. Nothing in this folder has been posted anywhere.
+Every piece here is a draft. Nothing in this folder has been posted anywhere. Every link points at the site, https://hpc-ops-kit.vercel.app/.
 
-| File | Where it goes | Ready to post |
+| File | Where it goes | When (see [campaign/launch-plan.md](../campaign/launch-plan.md)) |
 |---|---|---|
-| [github-release.md](github-release.md) | Release on this repo, tag `launch-2026-27` | Now |
-| [github-discussion.md](github-discussion.md) | Announcements category of a repo with Discussions on | Now |
-| [linkedin.md](linkedin.md) | LinkedIn post from the author's profile | Now |
-| [x-thread.md](x-thread.md) | X (Twitter): single post plus a 4-post thread | Now |
-| [reddit-r-hpc.md](reddit-r-hpc.md) | r/HPC text post | Now, after reading the subreddit rules |
-| [email.md](email.md) | Email to colleagues and contacts | Now |
-| [amazon-live.md](amazon-live.md) | Follow-up for every channel once Amazon listings go live | After the `{{AMAZON_...}}` tokens are filled |
+| [github-release.md](github-release.md) | Release on this repo, tag `launch-2026-27` | Launch day, first |
+| [linkedin.md](linkedin.md) | LinkedIn post from the author's profile, plus banner and Featured link | Launch day morning |
+| [x-thread.md](x-thread.md) | X (Twitter): a 5-post thread and a single post | Launch day |
+| [email.md](email.md) | Personal note to contacts, and an announcement for an opted-in list | Launch day |
+| [github-discussion.md](github-discussion.md) | Announcements category of a repo with Discussions on | Launch week |
+| [reddit-r-hpc.md](reddit-r-hpc.md) | r/HPC text post | Launch week, after reading the subreddit rules |
 
 Claims in these posts come from the live site and the books' own listing copy. Keep them that way: no ranking, sales or review claims until there are real ones.
 

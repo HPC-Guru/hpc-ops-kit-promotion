@@ -1,12 +1,17 @@
 # GitHub release
 
+**Repo:** HPC-Guru/hpc-ops-kit-promotion
 **Tag:** `launch-2026-27`
-**Title:** The HPC Reference Series, 2026–27 Edition (Rev 2.6) is out
-**Attach:** `assets/og.jpg`
+**Title:** The HPC Reference Series is now available
+**Attach:** `assets/launch/launch-card-1200x630.png`
 
 ---
 
-Two field references for the people who buy, build, secure and staff HPC systems are now available as PDFs at **https://hpc-ops-kit.vercel.app/**. Paperback, hardcover and Kindle editions are in Amazon's review and will be linked here when they go live.
+![The HPC Reference Series: now available](https://raw.githubusercontent.com/HPC-Guru/hpc-ops-kit-promotion/main/assets/launch/launch-card-1200x630.png)
+
+## Two field references for the people who buy, build, secure and staff HPC systems
+
+**Getting to Know HPC** and **The HPC Solutions Playbook**, 2026–27 Edition, are on sale now at **[hpc-ops-kit.vercel.app](https://hpc-ops-kit.vercel.app/)**.
 
 ### Who it's for
 
@@ -16,31 +21,31 @@ Two field references for the people who buy, build, secure and staff HPC systems
 - **Cybersecurity:** NIST SP 800-223 and 800-234, and DISA STIGs and where they collide with HPC
 - **DoD and government:** classified and air-gapped design and STIG-hardened builds, written from public sources only
 
-### What shipped
+### What's inside
 
-**Getting to Know HPC: Hardware, Roles & Responsibilities** (116 pages)
-One shared picture of the supercomputer, organized by audience: foundations for everyone, acquisition for executives and program managers, every engineering topic in build order (including a 1,000-node reference build), NIST SP 800-223/800-234 and DISA STIGs for security teams, and a hiring kit for recruiters.
+**Vol 01 · Getting to Know HPC: Hardware, Roles & Responsibilities** (116 pages)
+One supercomputer, four audiences, one shared picture. The hardware in plain language, fourteen roles and a RACI matrix, acquisition and acceptance testing, every engineering topic in build order, security baselines, and a hiring kit.
 
-**The HPC Solutions Playbook: Validated Reference Configurations & SOPs** (101 pages)
-A 12-step quick start, a production platform baseline, five workload SOPs (CFD, AI/ML, real-time GNSS, genomics, physics) and a fault isolation guide with decision trees for nine families of failure.
+**Vol 02 · The HPC Solutions Playbook: Validated Reference Configurations & SOPs** (101 pages)
+Build it, run it, fix it. A 12-step quick start, a production platform baseline, five workload SOPs (CFD, AI/ML, real-time GNSS, genomics, physics) and fault isolation trees for nine families of failure.
 
-**HPC Lab** (included with the bundle)
-13 hands-on labs on a small real cluster (Slurm with accounting, four compute nodes, a Kubernetes node) that runs on your laptop with Docker or in GitHub Codespaces. An automatic checker grades each fix from the live cluster.
+**HPC Lab** (included with the complete series)
+13 hands-on labs on a small real cluster (Slurm with accounting, four compute nodes, a Kubernetes node) in Docker or GitHub Codespaces. Each lab breaks something, and an automatic checker grades your fix.
 
-### Tested, and labeled where it couldn't be
+### Tested where it could be, labeled where it couldn't
 
-- A 1,064-node Slurm configuration from the Playbook was loaded by a live Slurm controller (26.05 series) and ran a test MPI job
-- 9 of 9 batch job scripts passed Slurm's own test submission
-- 27 shell and job-script blocks were checked with ShellCheck
-- 138 cited sources; every key claim is tagged verified, practitioner judgment or re-verify
+- A 1,064-node Slurm configuration loaded by a live controller, with a test MPI job run
+- 9 of 9 batch scripts accepted by Slurm's test submission; 27 script blocks checked with ShellCheck
+- 138 cited sources, and every key claim tagged verified, practitioner judgment or re-verify
 
 ### Get it
 
 | | |
 |---|---|
-| Both PDFs + HPC Lab | $24.99 · https://hpc-ops-kit.vercel.app/#order |
-| One PDF | $14.99 · https://hpc-ops-kit.vercel.app/#order |
-| Free 7-page sample | https://hpc-ops-kit.vercel.app/files/HPC_Reference_Series_Sample.pdf |
-| Amazon (paperback $34.99, hardcover $49.99, Kindle $12.99) | In review, links coming |
+| **The complete series** (both PDFs + HPC Lab) | **$24.99** |
+| Getting to Know HPC (PDF) | $14.99 |
+| The HPC Solutions Playbook (PDF) | $14.99 |
 
-Corrections ship as numbered errata, and buyers get corrected revisions of the 2026–27 Edition at no charge.
+**[Buy now at hpc-ops-kit.vercel.app →](https://hpc-ops-kit.vercel.app/#order)** · **[Free 7-page sample, no sign-up →](https://hpc-ops-kit.vercel.app/files/HPC_Reference_Series_Sample.pdf)**
+
+Instant download, and corrected revisions of the 2026–27 Edition at no charge.
